@@ -8,7 +8,7 @@ export const siteData = {
   subtitle:
     "A digital notebook where analytics, books, and creativity meet.",
 
-  email: "YOUR EMAIL",
+  email: "toobaistkar@gmail.com",
 
   github: "YOUR GITHUB",
 
